@@ -90,6 +90,10 @@
 .pic--vhod img { object-position: 50% 30%; }
 :focus-visible { outline-color: var(--ink) !important; }
 .footer .btn--xl { min-width: 0; white-space: normal; }
+footer.closing { height: auto !important; min-height: 0 !important; padding-top: 56px !important; padding-bottom: 40px !important; }
+footer.closing > .wrap { display: block !important; min-height: 0 !important; }
+footer.closing .footer__legal { margin-top: 32px; }
+.closing__links .footer__address { font-size: clamp(24px, 2vw + 12px, 36px); }
 .footer__address { overflow-wrap: anywhere; }
 @media (max-width: 1023px) { .lead-col { display: contents; } .lead-col > * { grid-column: 1 / -1; } .lead-col > .section-head { order: 1; margin-bottom: 0; } .lead-col + .frame, .lead-col + .ask { order: 2; } .lead-col > .rows, .lead-col > .faq { order: 3; } .grid:has(> .lead-col) { row-gap: 32px; } }
 @media (max-width: 639px) { .nav__logo small { display: none; } .moon { padding: 14px; margin-top: 18px; } .moon__h { display: none; } .phases { margin-top: 0; } .phases button { font-size: 13px; } .hero .btn-row .btn--secondary { display: none; } .hero--split .hero__media.rec { order: -1; flex: 0 0 120px; height: 120px !important; min-height: 0; aspect-ratio: auto; margin: 0 0 16px; } .moon__wa { display: none; } .duo .pic, .trio .pic { aspect-ratio: 4 / 3; } .vhod { grid-template-columns: 1fr; } .pic--pk { display: none; } .extra li { font-size: 15px; padding: 6px 0; } .pk li { font-size: 14px; } .ask .phones { display: none; } #pakety, #tusau, #kak, #zapis { min-height: 200svh; } .pic--vhod { aspect-ratio: 4 / 5; } .pk { grid-template-columns: 1fr 1fr !important; } .pk > article { grid-column: auto !important; } .actionbar { display: grid; grid-template-columns: auto minmax(0,1fr); } .actionbar .btn { white-space: nowrap; padding-inline: 12px; } }
